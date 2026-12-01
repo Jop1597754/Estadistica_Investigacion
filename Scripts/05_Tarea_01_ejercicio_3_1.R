@@ -1,10 +1,9 @@
 # Jop Rubén Escobedo Cruz
-# Matrícula
+# Matrícula 1597754
 # Fecha de entrega - 09/09/2026
 
 # EJERCICIO 3.1 ----
-# H0: mu = 16.5 ; H1: diferente a la media bace
-
+# H0: mu = 16.5 ; H1: diferente a la media base
 
 # Importar datos----
 
@@ -44,11 +43,5 @@ boxplot(cuadro1$Diametro,
         ylab = "Diámetro (cm)")
 
 # Prueba de una sola muestra
-
-boxplot(cuadro1$Diametro)
 t.test(cuadro1$Diametro, mu = 16.5, alternative = "two.sided")
-
-
-library(rmarkdown)
-
 
